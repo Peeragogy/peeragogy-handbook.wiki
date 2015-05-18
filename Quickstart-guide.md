@@ -11,7 +11,8 @@ For a quick view of our current priorities, please read the [Distributed Roadmap
 
 # Semi-technical: Making an edit.
 
-First, join Github if you have not done so already.
+First, join Github if you have not done so already.  Have a look at https://github.com/Peeragogy/Peeragogy.github.io which is the back end of our site.
+
 Fork the page via the "Fork" button in the upper right on
 https://github.com/Peeragogy/Peeragogy.github.io and make then changes
 in your own version, then send pull requests and they can be merged.
@@ -20,7 +21,7 @@ Browse to the file you want to edit, for example:
 https://github.com/Peeragogy/Peeragogy.github.io/blob/master/a_specific_project.md
 Click the "pencil icon" in the grey bar across the screen.
 
-Once you've made the change you'll have to submit a pull request.  Note: for us to include changes, you'll have to agree to our license in writing.
+Once you've made the change you'll have to submit a pull request.  Note: for us to include changes, you'll have to agree to our license in writing.  Alternatively, if you want to be more active in making or reviewing changes from others, we can give you direct access to the peeragogy.github.io backend.
 
 # Technical: Editing via commandline.
 
