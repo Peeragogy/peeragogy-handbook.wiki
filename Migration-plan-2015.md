@@ -18,7 +18,7 @@ Future editing will happen in LaTeX, directly on Github or on the synced Authore
 
 However, there are other alternatives that we should seriously consider.  The first option is basically just a subset of the above.  
 
-In short, we could use Markdown the main format for editing, and not LaTeX.  It's a simpler language, but we don't have a lot of fancy equations or anything like that to manage.  We could use Github as the editing platform rather than Authorea, which may be easier.  Exporting Markdown to LaTeX is of course possible when it comes time to move the book to print.
+- In short, we could use Markdown the main format for editing, and not LaTeX.  It's a simpler language, but we don't have a lot of fancy equations or anything like that to manage.  We could use Github as the editing platform rather than Authorea, which may be easier.  Exporting Markdown to LaTeX is of course possible when it comes time to move the book to print.
 
 ***
 
