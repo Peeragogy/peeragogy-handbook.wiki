@@ -1,3 +1,7 @@
+# Meta:
+
+[This mindmap](https://coggle.it/diagram/VVofxTk2IWpKt7y3) as a step toward making this easier to understand, access, and work with.
+
 # Nontechnical: Getting to know us.
 
 The easiest way to get started would be to join one of our weekly hangouts.
