@@ -1,4 +1,4 @@
-# Meta:
+# Preamble:
 
 We aim to welcome all contributions with unconditional love.
 
