@@ -18,7 +18,7 @@ For a quick view of our current priorities, please read the [Distributed Roadmap
 
 First, join Github if you have not done so already.  Have a look at https://github.com/Peeragogy/Peeragogy.github.io which is the back end of [peeragogy.org](http://peeragogy.org).
 
-- If you're a member of the Peeragogy organization, you have edit access and you can change pages in that repository directly.  At first, you can just use Github like a wiki.  That's the simplest thing to do.  For example, to edit the license page -- to make sure you've signed the license, link your name to your home page, or what have you -- browse to [license.md](https://github.com/Peeragogy/Peeragogy.github.io/blob/master/license.md) in the main directory and click on the pencil icon.  You'll get a straightforward editing interface.  Add a summary of your change in the box at the bottom of the page, and go ahead and commit to master.  Once it's saved, your change will show up on [http://peeragogy.github.io/license.html](http://peeragogy.github.io/license.html).  Hopefully you'll agree that it really couldn't be simpler.  Other source files for the book are saved in the https://github.com/Peeragogy/Peeragogy.github.io directory in markdown format, so feel free to dive in. A history of changes appears on https://github.com/Peeragogy/Peeragogy.github.io/commits/master. 
+- If you're a member of the Peeragogy organization, you have edit access and you can change pages in that repository directly.  In fact, you can use Github like a wiki, and to begin, that's the simplest thing to do.  For example, to edit the license page -- to make sure you've signed the license, or to link your name to your home page, for example -- browse to [license.md](https://github.com/Peeragogy/Peeragogy.github.io/blob/master/license.md) in the main directory and click on the "pencil" icon.  You'll get a straightforward editing interface.  Add a summary of your change in the box at the bottom of the page, and go ahead and commit to master.  Once it's saved, your change will show up on [http://peeragogy.github.io/license.html](http://peeragogy.github.io/license.html).  Hopefully you'll agree that it really couldn't be simpler.  Other source files for the book are saved in the https://github.com/Peeragogy/Peeragogy.github.io directory in markdown format, so feel free to dive in. A history of changes appears on https://github.com/Peeragogy/Peeragogy.github.io/commits/master. 
 
 - If you're not a member of the Peeragogy organization, you can still contribute, but it will require a couple extra steps.  Fork the page via the "Fork" button in the upper right on
 https://github.com/Peeragogy/Peeragogy.github.io and make then changes
@@ -65,3 +65,9 @@ bundle exec jekyll serve
 ```
 
 Browse to `http://0.0.0.0:4000/`.  Read the Jekyll docs for more information.
+
+# OK, so you really want to geek out?
+
+This section of the Quickstart guide is for people who want to help with technical editing for the production of the print version of the book, or who want to write some CSS or other code to improve the look and feel of peeragogy.org -- or who want to dive into other more technical topics.  If that doesn't describe your interest, no worries. 
+
+If it does, please help us finish this manual :-)
