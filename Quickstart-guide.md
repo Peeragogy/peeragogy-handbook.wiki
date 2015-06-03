@@ -16,7 +16,7 @@ For a quick view of our current priorities, please read the [Distributed Roadmap
 
 # Semi-technical: Making an edit.
 
-First, join Github if you have not done so already.  Have a look at https://github.com/Peeragogy/Peeragogy.github.io which is the back end of our site.
+First, join Github if you have not done so already.  Have a look at https://github.com/Peeragogy/Peeragogy.github.io which is the back end of [peeragogy.org](http://peeragogy.org).
 
 - If you're a member of the Peeragogy organization, you have edit access and you can change pages in that repository directly.  At first, you can just use Github like a wiki.  That's the simplest thing to do.  For example, to edit the license page -- to make sure you've signed the license, link your name to your home page, or what have you -- browse to [license.md](https://github.com/Peeragogy/Peeragogy.github.io/blob/master/license.md) in the main directory and click on the pencil icon.  You'll get a straightforward editing interface.  Add a summary of your change in the box at the bottom of the page, and go ahead and commit to master.  Once it's saved, your change will show up on [http://peeragogy.github.io/license.html](http://peeragogy.github.io/license.html).  Hopefully you'll agree that it really couldn't be simpler.  Other source files for the book are saved in the https://github.com/Peeragogy/Peeragogy.github.io directory in markdown format, so feel free to dive in. A history of changes appears on https://github.com/Peeragogy/Peeragogy.github.io/commits/master. 
 
