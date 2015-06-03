@@ -1,0 +1,1 @@
+Public domain, via CC-Zero.
