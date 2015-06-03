@@ -12,7 +12,7 @@ You'll probably have some questions in mind after looking at that.  Great!
 # Nontechnical: Getting to know us.
 
 The easiest way to get started would be to join one of our weekly hangouts.
-For a quick view of our current priorities, please read the [Distributed Roadmap](http://peeragogy.github.io/distributed_roadmap.html) page in the handbook.
+And for a quick view of our current priorities, please read the [Distributed Roadmap](http://peeragogy.github.io/distributed_roadmap.html) page in the handbook.
 
 # Semi-technical: Making an edit.
 
