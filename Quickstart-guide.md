@@ -18,17 +18,19 @@ For a quick view of our current priorities, please read the [Distributed Roadmap
 
 First, join Github if you have not done so already.  Have a look at https://github.com/Peeragogy/Peeragogy.github.io which is the back end of our site.
 
-Fork the page via the "Fork" button in the upper right on
+- If you're a member of the Peeragogy organization, you have edit access and you can change pages in that repository directly.  At first, you can just use Github like a wiki.  That's the simplest thing to do.  For example, to edit the license page -- to make sure you've signed the license, link your name to your home page, or what have you -- browse to [license.md](https://github.com/Peeragogy/Peeragogy.github.io/blob/master/license.md) in the main directory and click on the pencil icon.  You'll get a straightforward editing interface.  Add a summary of your change in the box at the bottom of the page, and go ahead and commit to master.  Once it's saved, your change will show up on [http://peeragogy.github.io/license.html](http://peeragogy.github.io/license.html).  It couldn't be simpler.  Other source files for the book are saved in the [https://github.com/Peeragogy/Peeragogy.github.io] directory in markdown format. A history of changes appears on [https://github.com/Peeragogy/Peeragogy.github.io/commits/master]. 
+
+- If you're not a member of the Peeragogy organization, you can still contribute, but it will require a couple extra steps.  Fork the page via the "Fork" button in the upper right on
 https://github.com/Peeragogy/Peeragogy.github.io and make then changes
 in your own version, then send pull requests and they can be merged.
-You can do all of this online through the Github interface!
-Browse to the file you want to edit, for example:
+You can do all of this online through the Github interface if you want!
+Browse to the file you would like to edit in your fork, for example:
 https://github.com/USERNAME/Peeragogy.github.io/blob/master/a_specific_project.md
-Click the "pencil icon" in the grey bar across the screen.
-
-Once you've made the change you'll have to submit a pull request.  Note: for us to include changes, you'll have to agree to our license in writing.  Alternatively, if you want to be more active in making or reviewing changes from others, we can give you direct access to the peeragogy.github.io backend.
+Click the "pencil icon" in the grey bar across the screen, and carry out your edits. Once you've made the change you'll have to submit a pull request.  Note: for us to include changes, like site editors, you'll have to agree to our license in writing.  
 
 # Technical: Editing via commandline.
+
+If you like, you can also use the power of Git to edit the book comfortably in your favorite text editor.
 
 ```
 git clone https://github.com/Peeragogy/Peeragogy.github.io  [or your fork]
