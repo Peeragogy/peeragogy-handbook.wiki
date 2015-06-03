@@ -2,9 +2,10 @@
 
 We aim to welcome all contributions with unconditional love.
 
-What we mean by that is illustrated in this mindmap [[source](https://coggle.it/diagram/VVofxTk2IWpKt7y3)], and we hope the image is a useful first step toward making our project easier to understand, access, and work with.
+What we mean by that is illustrated in this mindmap, and we hope the image is a useful first step toward making our project easier to understand, access, and work with.
 
 ![Unconditional Love](http://metameso.org/~joe/unconditional_love.png)
+<span style="text-align:right;">[[source](https://coggle.it/diagram/VVofxTk2IWpKt7y3)]</span>
 
 You'll probably have some questions in mind after looking at that.  Great!
 
