@@ -1,6 +1,8 @@
 # Meta:
 
-[This mindmap](https://coggle.it/diagram/VVofxTk2IWpKt7y3) as a step toward making this easier to understand, access, and work with.
+We aim to welcome all contributions with unconditional love.
+
+What we mean by that is illustrated in [this mindmap](https://coggle.it/diagram/VVofxTk2IWpKt7y3), and we hope the image is a useful step toward making this project easier to understand, access, and work with.
 
 ![Unconditional Love](http://metameso.org/~joe/unconditional_love.png)
 
