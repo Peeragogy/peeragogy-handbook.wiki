@@ -5,7 +5,7 @@ We aim to welcome all contributions with unconditional love.
 We've started to illustrate what we mean by that in this mindmap, and we hope the image is a useful first step toward making our project easier to understand, access, and work with.  
 
 ![Unconditional Love](http://metameso.org/~joe/unconditional_love.png)
-[[source](https://coggle.it/diagram/VVofxTk2IWpKt7y3)] If you want to look at a large version of this, right click and "View Image".
+[[source](https://coggle.it/diagram/VVofxTk2IWpKt7y3)] [_If you want to look at a large version of this, right click and "View Image"._]
 
 You'll probably have some questions in mind after looking at that.  Great!
 
