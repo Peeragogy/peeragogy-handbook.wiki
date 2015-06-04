@@ -76,4 +76,4 @@ If it does, please help us finish this manual :-)
 
 - Technical editing stuff: [start here](https://github.com/Peeragogy/peeragogy-handbook)
 - Website stuff: in the Jekyll repo
-- Other technical stuff: talk to us during a hangout, or join the peeragogy google group and discuss with us there.
+- Other technical stuff: talk to us during a hangout, or join the [peeragogy google group](https://groups.google.com/forum/#!forum/peeragogy) and discuss with us there.
