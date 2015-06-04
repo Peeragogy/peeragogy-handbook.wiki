@@ -12,7 +12,7 @@ You'll probably have some questions in mind after looking at that.  Great!
 # Nontechnical: Getting to know us.
 
 The easiest way to get started would be to join one of our weekly hangouts.
-And for a quick view of the project's current priorities, please read the [Distributed Roadmap](http://peeragogy.github.io/distributed_roadmap.html) page in the handbook.  Don't feel that you've got to read the whole handbook before jumping in.  But, if you find a part you think you can improve, that's awesome.
+And for a quick view of the project's current priorities, please read the [Distributed Roadmap](http://peeragogy.github.io/distributed_roadmap.html) page in the _Peeragogy Handbook_.  Don't feel that you've got to read the whole handbook before jumping in.  But, if you find a part you think you can improve, that's awesome.  You can download the book for free, or read it, on [peeragogy.org](http://peeragogy.github.io/).
 
 To view or review recent work on the project, please visit http://is.gd/peeragogy_wrap.﻿
 
