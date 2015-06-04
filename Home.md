@@ -1,1 +1,1 @@
-Welcome to the peeragogy-handbook wiki!
+Welcome to the peeragogy handbook wiki!  Probably best to start with our [Quickstart guide](https://github.com/Peeragogy/peeragogy-handbook/wiki/Quickstart-guide) if you're new.
