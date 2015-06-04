@@ -32,7 +32,7 @@ Click the "pencil icon" in the grey bar across the screen, and carry out your ed
 
 # Technical: Editing via commandline.
 
-If you like, you can also use the power of Git to edit the book comfortably in your favorite text editor.
+If you like, you can also use the power of Git to edit the book comfortably in your favorite text editor.  This can be faster and you can make more wide-sweeping changes.
 
 ```
 git clone https://github.com/Peeragogy/Peeragogy.github.io  [or your fork]
