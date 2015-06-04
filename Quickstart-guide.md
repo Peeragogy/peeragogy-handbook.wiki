@@ -14,6 +14,8 @@ You'll probably have some questions in mind after looking at that.  Great!
 The easiest way to get started would be to join one of our weekly hangouts.
 And for a quick view of the project's current priorities, please read the [Distributed Roadmap](http://peeragogy.github.io/distributed_roadmap.html) page in the handbook.  Don't feel that you've got to read the whole handbook before jumping in.  But, if you find a part you think you can improve, that's awesome.
 
+To view or review recent work on the project, please visit http://is.gd/peeragogy_wrap.﻿
+
 # Semi-technical: Making an edit.
 
 First, join Github if you have not done so already.  Have a look at https://github.com/Peeragogy/Peeragogy.github.io which is the backend of [peeragogy.org](http://peeragogy.org).
