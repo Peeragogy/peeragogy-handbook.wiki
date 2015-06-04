@@ -27,7 +27,7 @@ https://github.com/Peeragogy/Peeragogy.github.io and make then changes
 in your own version, then send pull requests and they can be merged.
 You can do all of this online through the Github interface if you want!
 Browse to the file you would like to edit in your fork, for example:
-https://github.com/USERNAME/Peeragogy.github.io/blob/master/a_specific_project.md
+[https://github.com/USERNAME/Peeragogy.github.io/blob/master/a_specific_project.md](https://github.com/USERNAME/Peeragogy.github.io/blob/master/a_specific_project.md).
 Click the "pencil icon" in the grey bar across the screen, and carry out your edits. Once you've made the change you'll have to submit a pull request.  Note: for us to include changes, like site editors, you'll have to agree to our license in writing.  
 
 # Technical: Editing via commandline.
