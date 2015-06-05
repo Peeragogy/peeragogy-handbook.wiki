@@ -74,7 +74,7 @@ This section of the Quickstart guide is for people who want to help with technic
 
 If it does, please help us finish this manual :-)
 
-- Technical editing stuff: [start here](https://github.com/Peeragogy/peeragogy-handbook)
-- Website stuff: in the Jekyll repo
-- Learn more about [Git](http://git-scm.com/doc) and help manage our repos
+- Technical editing: [start here](https://github.com/Peeragogy/peeragogy-handbook)
+- Website stuff: learn about [Jekyll](http://jekyllrb.com/) and contribute via the [Peeragogy.github.io](https://github.com/Peeragogy/Peeragogy.github.io) repository
+- Learn more about [Git](http://git-scm.com/doc) and help manage our repos and releases
 - Other technical stuff: talk to us during a hangout, or join the [peeragogy google group](https://groups.google.com/forum/#!forum/peeragogy) and discuss with us there.
