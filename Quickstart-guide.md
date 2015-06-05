@@ -35,7 +35,8 @@ Click the "pencil icon" in the grey bar near the top of the screen, and carry ou
 If you like, you can also use the power of Git to edit the book comfortably in your favorite text editor.  This can be faster and you can make more wide-sweeping changes.
 
 ```
-git clone https://github.com/Peeragogy/Peeragogy.github.io  [or your fork]
+git clone https://github.com/Peeragogy/Peeragogy.github.io
+[or your fork, if you're working in a fork]
 [edit .md files]
 git commit -a -m "describe changes"
 git push
