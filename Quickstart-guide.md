@@ -1,6 +1,6 @@
 # Prelude
 
-The micro quickstart guide on [peeragogy.org](peeragogy.github.io#quickstart) suggests the following steps:
+The micro quickstart guide on [peeragogy.org](http://peeragogy.github.io#quickstart) suggests the following steps:
 
 1. Create Github Account https://help.github.com/articles/signing-up-for-a-new-github-account/
 2. (optional) Contact the Peeragogy Project in Gitter https://gitter.im/Peeragogy
