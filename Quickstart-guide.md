@@ -1,11 +1,16 @@
-# Micro Quickstart Guide
+# Prelude
+
+The micro quickstart guide on [peeragogy.org](peeragogy.github.io#quickstart) suggests the following steps:
 
 1. Create Github Account https://help.github.com/articles/signing-up-for-a-new-github-account/
 2. (optional) Contact the Peeragogy Project in Gitter https://gitter.im/Peeragogy
 3. (optional) Create a https://hypothes.is/ account if you want to make comments.
-4. Start editing!
+4. (optional) Connect with <b>+Peeragogy Project</b> on Google+ and join our weekly meetings.
+5. Start editing, discussing, and commenting.
 
-# Preamble
+We will expand on this below.
+
+# Introduction
 
 We aim to welcome all contributions with unconditional love.
 
@@ -19,9 +24,12 @@ You'll probably have some questions in mind after looking at that.  Great!
 # Nontechnical: Getting to know us.
 
 The easiest way to get started would be to join one of our weekly hangouts.
-And for a quick view of the project's current priorities, please read the [Distributed Roadmap](http://peeragogy.github.io/distributed_roadmap.html) page in the _Peeragogy Handbook_.  Don't feel that you've got to read the whole handbook before jumping in.  But, if you find a part you think you can improve, that's awesome.  You can download the book for free, or read it, on [peeragogy.org](http://peeragogy.github.io/).
 
-To view or review recent work on the project, please visit [http://is.gd/peeragogy_wrap](http://is.gd/peeragogy_wrap).﻿
+For a quick view of the project's current priorities, please read the [Distributed Roadmap](http://peeragogy.github.io/distributed_roadmap.html) page in the _Peeragogy Handbook_.  Don't feel that you've got to read the whole handbook before jumping in.  But, if you find a part you think you can improve, that's awesome.  You can download the book for free, or read it, on [peeragogy.org](http://peeragogy.github.io/).
+
+Recent comments from across the site are collected in this [Digg folder](http://digg.com/reader/folder/Peeragogy) (requires login).
+
+To view or review recent work on the project, please visit [http://is.gd/peeragogy_wrap](http://is.gd/peeragogy_wrap).﻿  
 
 # Semi-technical: Making an edit.
 
