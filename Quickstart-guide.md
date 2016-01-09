@@ -35,15 +35,20 @@ To view or review recent work on the project, please visit [http://is.gd/peerago
 
 First, join [Github](http://github.com) if you have not done so already.  Have a look at https://github.com/Peeragogy/Peeragogy.github.io which is the backend of [peeragogy.org](http://peeragogy.org).
 
-- If you're a member of the Peeragogy organization, you have edit access and you can change pages in that repository directly.  In fact, you can use Github like a wiki, and to begin, that's the simplest thing to do.  For example, to edit the license page -- to make sure you've signed the license, or to link your name to your home page, for example -- browse to [license.md](https://github.com/Peeragogy/Peeragogy.github.io/blob/master/license.md) in the main directory and click on the "pencil" icon.  You'll get a straightforward editing interface.  Add a summary of your change in the box at the bottom of the page, and go ahead and commit to master.  Once it's saved, your change will show up on [http://peeragogy.github.io/license.html](http://peeragogy.github.io/license.html).  Hopefully you'll agree that it really couldn't be simpler.  Other source files for the book are also saved in the [main directory of Peeragogy.github.io](https://github.com/Peeragogy/Peeragogy.github.io) in markdown format, and now that you know how, feel free to dive in and edit any page you like. A history of changes appears [here](https://github.com/Peeragogy/Peeragogy.github.io/commits/master). 
+## If you're already a member of the Peeragogy organization on Github...
 
-- If you're not a member of the Peeragogy organization, you can still contribute, but it will require a couple extra steps.  Fork the page via the "Fork" button in the upper right on
+... Then you have edit access and you can change pages in that repository directly.  In fact, you can use Github like a wiki, and to begin, that's the simplest thing to do.  For example, to edit the license page -- to make sure you've signed the license, or to link your name to your home page, for example -- browse to [license.md](https://github.com/Peeragogy/Peeragogy.github.io/blob/master/license.md) in the main directory and click on the "pencil" icon.  You'll get a straightforward editing interface.  Add a summary of your change in the box at the bottom of the page, and go ahead and commit to master.  Once it's saved, your change will show up on [http://peeragogy.github.io/license.html](http://peeragogy.github.io/license.html).  Hopefully you'll agree that it really couldn't be simpler.  Other source files for the book are also saved in the [main directory of Peeragogy.github.io](https://github.com/Peeragogy/Peeragogy.github.io) in markdown format, and now that you know how, feel free to dive in and edit any page you like. A history of changes appears [here](https://github.com/Peeragogy/Peeragogy.github.io/commits/master). 
+
+## If you're not a member of the Peeragogy organization....
+
+.. then you can still contribute, but it will require a couple extra steps.
+Fork the page via the "Fork" button in the upper right on
 https://github.com/Peeragogy/Peeragogy.github.io and make then changes
 in your own version, then send pull requests and they can be merged.
-You can do all of this online through the Github interface if you want!
+You can also do all of this online through the Github interface if you want!
 Browse to the file you would like to edit in your fork, for example:
 [https://github.com/USERNAME/Peeragogy.github.io/blob/master/a_specific_project.md](https://github.com/USERNAME/Peeragogy.github.io/blob/master/a_specific_project.md).
-Click the "pencil icon" in the grey bar near the top of the screen, and carry out your edits. Once you've made the change you'll have to submit a pull request.  Note: for us to include changes, you'll have to agree to our [license](http://peeragogy.github.io/license.html) in writing.  
+Click the "pencil icon" in the grey bar near the top of the screen, and carry out your edits. Once you've made the change you'll have to submit a pull request.  Note: for us to include changes, you'll have to agree to our [license](http://peeragogy.github.io/license.html) in writing.
 
 # Technical: Editing via commandline.
 
@@ -64,10 +69,32 @@ git push
 [If working in a fork, send pull requests from time to time.]
 ```
 
-If you want to *preview* changes to see how they will look on the site
-before you push them, you can install Jekyll and build the site locally.
+# Previewing changes
 
-The setup steps are:
+If you want to *preview* changes you before you post them, in other words, see how they will look on the site
+before you run `git push` and/or send a pull request, then you can install Jekyll and build the site locally on your own machine.  Alternatively, you can view your fork of the site using Github Pages, but you'll need to make one change before the Github Pages will work on a fork.  
+
+## Previewing your fork over the web
+
+Here are the glorious details:
+
+> ```
+git checkout gh-pages 
+git rebase master 
+[now make some changes]
+git push origin gh-pages
+[see how they look at http://USERNAME.github.io/Peeragogy.github.io]
+git checkout master 
+git merge gh-pages
+git push origin master
+[now submit a pull request]
+```
+
+(More info: [Easily keep gh-pages in sync with master](http://lea.verou.me/2011/10/easily-keep-gh-pages-in-sync-with-master/), [Merging vs Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing), [User, Organization, and Project pages](https://help.github.com/articles/user-organization-and-project-pages/).)
+
+## Previewing locally
+
+To preview changes using Jekyll on your own computer, you can skip the above, but you will need to do some other setup steps instead:
 
 ```
 gem install github-pages
@@ -84,13 +111,13 @@ bundle exec jekyll serve
 
 Browse to `http://0.0.0.0:4000/`.  Read the Jekyll docs for more information.
 
-# OK, so you really want to geek out?
+# Oh, so you really want to geek out?
 
 This section of the Quickstart guide is for people who want to help with technical editing for the production of the print version of the book, or who want to write some CSS or other code to improve the look and feel of peeragogy.org -- or who want to dive into other more technical topics.  If that doesn't describe your interest, no worries. 
 
 If it does, please help us finish this manual :-)
 
-- Technical editing: [start here](https://github.com/Peeragogy/peeragogy-handbook)
-- Website stuff: learn about [Jekyll](http://jekyllrb.com/) and contribute via the [Peeragogy.github.io](https://github.com/Peeragogy/Peeragogy.github.io) repository
+- Technical editing to produce the PDF version of the book with LaTeX: [start here](https://github.com/Peeragogy/peeragogy-handbook)
+- Website stuff: learn more about [Jekyll](http://jekyllrb.com/) and contribute via the [Peeragogy.github.io](https://github.com/Peeragogy/Peeragogy.github.io) repository or send [[your [fork](https://help.github.com/articles/fork-a-repo/)
 - Learn more about [Git](http://git-scm.com/doc) and help manage our repos and releases
 - Other technical stuff: talk to us during a hangout, or join the [peeragogy google group](https://groups.google.com/forum/#!forum/peeragogy) and discuss with us there.
