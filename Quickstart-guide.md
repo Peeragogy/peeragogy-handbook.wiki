@@ -72,7 +72,7 @@ git push
 # Previewing changes
 
 If you want to *preview* changes you before you post them, in other words, see how they will look on the site
-before you run `git push` and/or send a pull request, then you can install Jekyll and build the site locally on your own machine.  Alternatively, you can view your fork of the site using Github Pages, but you'll need to make one change before the Github Pages will work on a fork.  
+before you run `git push` and/or send a pull request, then you can install Jekyll and build the site locally on your own machine.  Alternatively, you can view your fork of the site using Github Pages, but you'll need to make one change before the Github Pages will work on a fork.   The reason it works like this is explained, more or less, on Github's [User, Organization, and Project pages](https://help.github.com/articles/user-organization-and-project-pages/) documentation.
 
 ## Previewing your fork over the web
 
@@ -90,7 +90,7 @@ git push origin master
 [now submit a pull request]
 ```
 
-(More info: [Easily keep gh-pages in sync with master](http://lea.verou.me/2011/10/easily-keep-gh-pages-in-sync-with-master/), [Merging vs Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing), [User, Organization, and Project pages](https://help.github.com/articles/user-organization-and-project-pages/).)
+(More info: [Easily keep gh-pages in sync with master](http://lea.verou.me/2011/10/easily-keep-gh-pages-in-sync-with-master/), [Merging vs Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing).)
 
 ## Previewing locally
 
@@ -118,6 +118,6 @@ This section of the Quickstart guide is for people who want to help with technic
 If it does, please help us finish this manual :-)
 
 - Technical editing to produce the PDF version of the book with LaTeX: [start here](https://github.com/Peeragogy/peeragogy-handbook)
-- Website stuff: learn more about [Jekyll](http://jekyllrb.com/) and contribute via the [Peeragogy.github.io](https://github.com/Peeragogy/Peeragogy.github.io) repository or send [[your [fork](https://help.github.com/articles/fork-a-repo/)
+- Website stuff: learn more about [Jekyll](http://jekyllrb.com/) and contribute via the [Peeragogy.github.io](https://github.com/Peeragogy/Peeragogy.github.io) repository, or send [pull requests](https://help.github.com/articles/using-pull-requests/) from your [fork](https://help.github.com/articles/fork-a-repo/)
 - Learn more about [Git](http://git-scm.com/doc) and help manage our repos and releases
-- Other technical stuff: talk to us during a hangout, or join the [peeragogy google group](https://groups.google.com/forum/#!forum/peeragogy) and discuss with us there.
+- Other technical and non-technical stuff: talk to us during a hangout, or join the [peeragogy google group](https://groups.google.com/forum/#!forum/peeragogy), or hop on [Gitter](https://gitter.im/Peeragogy) and discuss more with us there.
