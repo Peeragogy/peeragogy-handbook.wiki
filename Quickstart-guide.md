@@ -8,7 +8,9 @@ The micro quickstart guide on [peeragogy.org](http://peeragogy.github.io#quickst
 4. (optional) Connect with <b>[+Peeragogy Project](https://plus.google.com/u/0/b/104434173211092362220/)</b> on Google+ and join our weekly meetings.
 5. Start editing, discussing, and commenting.
 
-We will expand on this below.  Before that, let's just mention what you're looking at:  This is a wiki page associated with one of the Peeragogy Project's repositories on Github.  In particular, the repository contains the source code for the **print** edition of the Peeragogy Handbook.  The Peeragogy Handbook is 
+We will expand on this below.
+
+Before that, let's just mention what you're looking at right now.  This is a wiki page associated with one of the Peeragogy Project's repositories on Github.  In particular, the repository contains the source code for the **print** edition of the Peeragogy Handbook.  The Peeragogy Handbook is 
 
 > The no longer missing (free/open source) guide to peer production and peer learning
 
