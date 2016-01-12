@@ -10,7 +10,7 @@ The micro quickstart guide on [peeragogy.org](http://peeragogy.github.io#quickst
 
 We will expand on this below.
 
-Before that, let's just mention what you're looking at right now.  This is a wiki page associated with one of the Peeragogy Project's repositories on Github.  In particular, the repository contains the source code for the **print** edition of the Peeragogy Handbook.  The Peeragogy Handbook is 
+Before that, let's just mention what you're looking at right now.  This is a wiki page associated with one of the Peeragogy Project's repositories on Github.  In particular, this repository contains the source code for the **print** edition of the Peeragogy Handbook.  The Peeragogy Handbook is 
 
 > The no longer missing (free/open source) guide to peer production and peer learning
 
