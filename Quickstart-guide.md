@@ -27,7 +27,7 @@ You'll probably have some questions in mind at this point.  Great!
 
 # Nontechnical: Getting to know us.
 
-The easiest way to get started would be to join one of our weekly hangouts.  Send your expression of interest to <b>[+Peeragogy Project](https://plus.google.com/u/0/b/104434173211092362220/)</b> or peeragogy `@` gmail `.` com to get an invite to one of these.
+The easiest way to get started would be to join one of our weekly hangouts.  Send your expression of interest to <b>[+Peeragogy Project](https://plus.google.com/u/0/b/104434173211092362220/)</b> or <i>peeragogy</i> `@` <i>gmail</i> `.` <i>com</i> to get an invite to one of these.
 
 For a quick overview of the project's current priorities, please read the [Distributed Roadmap](http://peeragogy.github.io/distributed_roadmap.html) page in the _Peeragogy Handbook_.  Feel free to have a browse through the book -- you certainly don't need to read the whole handbook before taking your next steps with peeragogy.  But, if you find a part you think you can improve, that's awesome.  You can download the book for free, or read it, on [peeragogy.org](http://peeragogy.github.io/).
 
