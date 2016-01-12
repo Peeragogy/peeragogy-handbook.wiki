@@ -49,7 +49,7 @@ First, join [Github](http://github.com) if you have not done so already.  Have a
 
 .. then you can still contribute, but it will require a couple extra steps.
 Fork the page via the "Fork" button in the upper right on
-https://github.com/Peeragogy/Peeragogy.github.io and make then changes
+https://github.com/Peeragogy/Peeragogy.github.io and then make changes
 in your own version, then send pull requests and they can be merged.
 You can also do all of this online through the Github interface if you want!
 Browse to the file you would like to edit in your fork, for example:
