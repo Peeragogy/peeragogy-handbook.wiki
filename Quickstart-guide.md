@@ -12,7 +12,7 @@ We will expand on this below.  Before that, let's just mention what you're looki
 
 # Introduction
 
-We aim to welcome all contributions with unconditional love.
+We aim to welcome all contributions to the Peeragogy project with unconditional love.
 
 We've started to illustrate what we mean by that in this mindmap, and we hope the image is a useful first step toward making our project easier to understand, access, and work with.  
 
