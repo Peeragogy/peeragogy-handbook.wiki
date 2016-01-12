@@ -128,4 +128,5 @@ If it does, please help us finish this manual :-)
 - Technical editing to produce the PDF version of the book with LaTeX: [start here](https://github.com/Peeragogy/peeragogy-handbook)
 - Website stuff: learn more about [Jekyll](http://jekyllrb.com/) and contribute via the [Peeragogy.github.io](https://github.com/Peeragogy/Peeragogy.github.io) repository, or send [pull requests](https://help.github.com/articles/using-pull-requests/) from your [fork](https://help.github.com/articles/fork-a-repo/)
 - Learn more about [Git](http://git-scm.com/doc) and help manage our repos and releases
+- Legal stuff: help with organizations, rights, lawsuits, subpoenas, and other exciting stuff as needed!
 - Other technical and non-technical stuff: talk to us during a hangout, or join the [peeragogy google group](https://groups.google.com/forum/#!forum/peeragogy), or hop on [Gitter](https://gitter.im/Peeragogy) and discuss more with us there.
