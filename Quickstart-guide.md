@@ -2,8 +2,8 @@
 
 The micro quickstart guide on [peeragogy.org](http://peeragogy.github.io#quickstart) suggests the following steps:
 
-1. Create Github Account https://help.github.com/articles/signing-up-for-a-new-github-account/
-2. (optional) Contact the Peeragogy Project in Gitter https://gitter.im/Peeragogy
+1. Create a Github Account https://help.github.com/articles/signing-up-for-a-new-github-account/
+2. (optional) Contact us in real time via our public rooms in Gitter https://gitter.im/Peeragogy
 3. (optional) Create a https://hypothes.is/ account if you want to make comments.
 4. (optional) Connect with <b>[+Peeragogy Project](https://plus.google.com/u/0/b/104434173211092362220/)</b> on Google+ and join our weekly meetings.
 5. Start editing, discussing, and commenting.
