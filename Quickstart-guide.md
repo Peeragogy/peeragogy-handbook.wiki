@@ -117,7 +117,7 @@ bundle exec jekyll serve
 
 Browse to `http://0.0.0.0:4000/`.  Read the Jekyll docs for more information.
 
-# Oh, so you really want to geek out?
+# So you really want to geek out?
 
 This section of the Quickstart guide is for people who want to help with technical editing for the production of the print version of the book, or who want to write some CSS or other code to improve the look and feel of peeragogy.org -- or who want to dive into other more technical topics.  If that doesn't describe your interest, no worries. 
 
