@@ -29,7 +29,9 @@ For a quick view of the project's current priorities, please read the [Distribut
 
 Recent comments from across the site are collected in this [Digg folder](http://digg.com/reader/folder/Peeragogy) (requires login).
 
-To view or review recent work on the project, please visit [http://is.gd/peeragogy_wrap](http://is.gd/peeragogy_wrap).﻿  
+You can generally contact one of us *live* or almost-live via our public rooms on the Gitter chat service https://gitter.im/Peeragogy (requires a Github login).
+
+To review recent work on the project, please visit [http://is.gd/peeragogy_wrap](http://is.gd/peeragogy_wrap).﻿  
 
 # Semi-technical: Making an edit.
 
