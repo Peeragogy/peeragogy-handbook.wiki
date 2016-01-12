@@ -19,7 +19,7 @@ We've started to illustrate what we mean by that in this mindmap, and we hope th
 ![Unconditional Love](http://metameso.org/~joe/unconditional_love.png)
 [[source](https://coggle.it/diagram/VVofxTk2IWpKt7y3)] _To view a large version of this, right click and "View Image"._
 
-You'll probably have some questions in mind after looking at that.  Great!
+You'll probably have some questions in mind at this point.  Great!
 
 # Nontechnical: Getting to know us.
 
