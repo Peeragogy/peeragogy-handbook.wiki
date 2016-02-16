@@ -58,6 +58,24 @@ Browse to the file you would like to edit in your fork, for example:
 [https://github.com/USERNAME/Peeragogy.github.io/blob/master/a_specific_project.md](https://github.com/USERNAME/Peeragogy.github.io/blob/master/a_specific_project.md).
 Click the "pencil icon" in the grey bar near the top of the screen, and carry out your edits. Once you've made the change you'll have to submit a pull request.  Note: for us to include changes, you'll have to agree to our [license](http://peeragogy.github.io/license.html) in writing.
 
+# Making new pages
+
+If you create a new page, make sure to add the title metadata at the top of the file, so that Jekyll/Github Pages will know that the file is there.  For example, here's how the top of the Social Bookmarking article is formatted:
+
+```
+---
+title: Social Bookmarking
+---
+
+Social Bookmarking 
+==================
+
+*Author/Editor*: Howard Rheingold April 2 10:41 AM Pacific;
+editor Gigi Johnson, April 10, 1:59pm PDT
+```
+
+The `title: ...` tag that's necessary for conversion to HTML to work.
+
 # Technical: Editing via commandline.
 
 If you like, you can also use the power of Git to edit the book comfortably in your favorite text editor.  This can be faster and you can make more wide-sweeping changes.
