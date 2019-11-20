@@ -104,7 +104,7 @@ before you run `git push` and/or send a pull request, then you can install Jekyl
 
 Here are the glorious details:
 
-> ```
+```
 git checkout gh-pages 
 git rebase master 
 [now make some changes]
