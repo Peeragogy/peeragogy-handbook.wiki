@@ -1,12 +1,15 @@
-# Prelude
+# Simple Quickstart Guide
 
-The micro quickstart guide on [peeragogy.org](http://peeragogy.github.io#quickstart) suggests the following steps:
+1. Check out the Peeragogy Handbook at https://peeragogy.org but please do not feel obligated to read the whole thing! You can contribute to improving the handbook right away.
 
-1. Create a Github Account https://help.github.com/articles/signing-up-for-a-new-github-account/
-2. (optional) Contact us in real time via our public rooms in Gitter https://gitter.im/Peeragogy
-3. (optional) Create a https://hypothes.is/ account if you want to make comments.
-4. (optional) Connect with <b>[+Peeragogy Project](https://plus.google.com/u/0/b/104434173211092362220/)</b> on Google+ and join our weekly meetings.
-5. Start editing, discussing, and commenting.
+2. Our ongoing public discussions are on Google Groups at https://groups.google.com/forum/#!forum/peeragogy.
+Sign up there to get email and post to the wider contributor community. Remember to ask questions!
+
+3. We use a site called "GitHub" to share our work with the world and coordinate our work together. We sometimes use other platforms such as Google Docs for editing the book together in real time. At any given point in time, the master copy of our shared work lives in a repository in Github. If you browse to https://github.com/Peeragogy you will see our "organization". The master copy of the Handbook content is at https://github.com/Peeragogy/Peeragogy.github.io. Github has a learning curve. There is something we can help you with.  A good first objective is to submit an "issue" that points out a way we could improve the content. A good second objective is to create a Github "pull request" in order to get your changes into the Handbook.  If that seems too complicated at the moment, don't worry. You can also join one of our live meetings and we will work together using tools that make it easy for you. Details about live meetings follow.
+
+4. We have live discussions using Jitsi Meet on Mondays at 8PM UK time. We use Zoom for some of our other meetings. You can install this software on most computers and smartphones. Get in touch with one of us via peeragogy@gmail.com if you want to join the meetings.
+
+5. Peeragogy is distributed across the web in other ways, and we are happy to see that it has been used in many projects. In our work together we have tried out many platforms and plan to continue experimenting! If you find peeragogues online, or offline, we hope you reach out! 
 
 We will expand on this below.
 
