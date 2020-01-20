@@ -1,5 +1,3 @@
-# Simple Quickstart Guide
-
 1. Check out the Peeragogy Handbook at https://peeragogy.org but please do not feel obligated to read the whole thing! You can contribute to improving the handbook right away.
 
 2. Our ongoing public discussions are on Google Groups at https://groups.google.com/forum/#!forum/peeragogy.
