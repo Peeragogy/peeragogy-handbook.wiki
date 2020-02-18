@@ -95,7 +95,7 @@ and uniform markup. Some key points:
     this</em>` – and it should not include extra spaces around marked
     up words – `<em> NOT like this </em>.`
 
-# When it comes to images
+## When it comes to images
 
 - Please remember to only use public domain images (either ones you have created yourself and waived copyright to, or ones that you find elsewhere and are sure of the public domain status).
 - Please remember to include the image in the source repo rather than hot-linking to other pages around the internet, so that the image will be available in downstream formats.  Images should go into the `./images/` subdirectory in Peeragogy.github.io repository.
