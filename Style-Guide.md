@@ -94,3 +94,10 @@ and uniform markup. Some key points:
     exactly surround the words that you’re marking up – `<em>like
     this</em>` – and it should not include extra spaces around marked
     up words – `<em> NOT like this </em>.`
+
+# When it comes to images
+
+- Please remember to only use public domain images (either ones you have created yourself and waived copyright to, or ones that you find elsewhere and are sure of the public domain status).
+- Please remember to include the image in the source repo rather than hot-linking to other pages around the internet, so that the image will be available in downstream formats.  Images should go into the `./images/` subdirectory in Peeragogy.github.io repository.
+- It's important to add "alt text" when you link to the image. The full format is: `![Alt text](/path/to/img.jpg "image title")`.  So, you'll see links like this: `![CC Zero](https://github.com/Peeragogy/Peeragogy.github.io/blob/master/images/Cc.logo.circle.svg.png "CC zero circle")` produce images like this: ![CC Zero](https://github.com/Peeragogy/Peeragogy.github.io/blob/master/images/Cc.logo.circle.svg.png "CC zero circle")
+
