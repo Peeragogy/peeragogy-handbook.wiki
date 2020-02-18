@@ -59,6 +59,10 @@ Browse to the file you would like to edit in your fork, for example:
 [https://github.com/USERNAME/Peeragogy.github.io/blob/master/a_specific_project.md](https://github.com/USERNAME/Peeragogy.github.io/blob/master/a_specific_project.md).
 Click the "pencil icon" in the grey bar near the top of the screen, and carry out your edits. Once you've made the change you'll have to submit a pull request.  Note: for us to include changes, you'll have to agree to our [license](http://peeragogy.github.io/license.html) in writing.
 
+## In any event....
+
+Please familiarize yourself with the ideas in our [Style Guide](https://github.com/Peeragogy/peeragogy-handbook/wiki/Style-Guide).
+
 # Making new pages
 
 If you create a new page, make sure to add the title metadata at the top of the file, so that Jekyll/Github Pages will know that the file is there.  For example, here's how the top of the Social Bookmarking article is formatted:
